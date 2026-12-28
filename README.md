@@ -5,7 +5,7 @@
 ### Install
 
 ```bash
-npm install --development eslint eslint-config-cretia
+bun add --dev eslint eslint-config-cretia
 ```
 
 ### Use
@@ -33,7 +33,7 @@ There are two ways to load this configuration:
 ### Install
 
 ```bash
-npm install --development prettier prettier-config-cretia
+bun add --dev prettier prettier-config-cretia
 ```
 
 ### Use

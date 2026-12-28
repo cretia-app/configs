@@ -4,6 +4,8 @@
 		"outDir": "./dist"
 	},
 	"compilerOptions": {
+		"baseUrl": null,
+		"types": ["node"],
 		"module": "NodeNext",
 		"moduleResolution": "nodenext"
 	}

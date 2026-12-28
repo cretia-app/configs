@@ -32,10 +32,10 @@
 	"scripts": {
 		"build": "tsc",
 		"clean": "rm -rf node_modules index.js index.d.ts",
-		"format": "prettier --write .",
-		"lint": "eslint .",
+		"format": "bun fmt .",
+		"lint": "bun lint --no-script",
 		"test": "exit 0",
-		"typecheck": "tsc --noEmit"
+		"typecheck": "bun check"
 	},
 	"dependencies": {
 		"@eslint/js": "9.x",
