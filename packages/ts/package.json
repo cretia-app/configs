@@ -31,10 +31,10 @@
 	"scripts": {
 		"build": "exit 0",
 		"clean": "rm -rf node_modules",
-		"format": "prettier --write .",
+		"format": "bun fmt .",
 		"lint": "exit 0",
 		"test": "exit 0",
-		"typecheck": "tsc --noEmit"
+		"typecheck": "bun check"
 	},
 	"devDependencies": {
 		"@cretia/eslint-config": "workspace:*"

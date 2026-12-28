@@ -1,6 +1,8 @@
 {
 	"extends": "@cretia/tsconfig",
 	"compilerOptions": {
+		"baseUrl": null,
+		"types": ["node"],
 		"module": "NodeNext",
 		"moduleResolution": "nodenext",
 		"declaration": true
